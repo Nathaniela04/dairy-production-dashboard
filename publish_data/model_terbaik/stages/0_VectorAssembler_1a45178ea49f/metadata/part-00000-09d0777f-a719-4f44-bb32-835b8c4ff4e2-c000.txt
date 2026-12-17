@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797429783216,"sparkVersion":"4.3.0","uid":"VectorAssembler_1a45178ea49f","paramMap":{"inputCols":["Days_in_milk","Lactation_Number","Tmit_mean","Feuchte_mean","THI_mean","AKG_mean"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_1a45178ea49f__output"}}
